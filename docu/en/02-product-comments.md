@@ -31,3 +31,10 @@ The endpoint is documented to return time-sorted product comments with paginatio
 ## Get started
 
 Review the [product comments documentation](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-comment) and test pagination in the Playground. For a custom collection workflow or integration with your analytics stack, [contact Bodapi](https://bodapi.com/contact).
+
+
+## Related TikTok Shop API endpoints
+
+Related guides: Product details](01-product-detail-sea.md) · [Product search](04-product-search.md) · [Mexico and Brazil details](03-product-detail-mx-br.md)
+
+Browse the full [API documentation index](../README.md) or visit [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) for endpoint details, testing, and plan information.
