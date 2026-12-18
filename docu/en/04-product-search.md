@@ -33,3 +33,8 @@ The endpoint is documented to return products matching a keyword, with default M
 Search is useful for discovery; the product detail endpoint is designed for follow-up lookups by product ID. Together they form a workflow from keyword discovery to product data retrieval.
 
 Start with the [product search documentation](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-search). For tailored search requirements or additional markets, [contact Bodapi](https://bodapi.com/contact).
+
+
+## Related TikTok Shop API endpoints
+
+Continue with [product details](01-product-detail-sea.md), [product comments](02-product-comments.md), and [shop product lists](05-shop-product-list.md). Browse the [complete API guide index](../README.md) or visit the [Bodapi product page](https://bodapi.com/apis/tiktok-app-data).
