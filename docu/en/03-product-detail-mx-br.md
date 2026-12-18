@@ -30,3 +30,8 @@ The endpoint is documented for TikTok Shop App product details in MX and BR. Its
 ## Get started
 
 Visit the [MX and BR product detail endpoint](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-info-v1) to review its parameters and test the Playground. For additional Latin American markets or a tailored data workflow, [contact Bodapi](https://bodapi.com/contact).
+
+
+## Related TikTok Shop API endpoints
+
+Continue with [Southeast Asia product details](01-product-detail-sea.md) and [product search](04-product-search.md). Browse the [complete API guide index](../README.md) or visit the [Bodapi product page](https://bodapi.com/apis/tiktok-app-data).
