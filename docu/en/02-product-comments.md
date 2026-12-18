@@ -38,3 +38,8 @@ Review the [product comments documentation](https://bodapi.com/apis/tiktok-app-d
 Related guides: Product details](01-product-detail-sea.md) · [Product search](04-product-search.md) · [Mexico and Brazil details](03-product-detail-mx-br.md)
 
 Browse the full [API documentation index](../README.md) or visit [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) for endpoint details, testing, and plan information.
+
+
+## Related TikTok Shop API endpoints
+
+Continue with [Southeast Asia product details](01-product-detail-sea.md), [product search](04-product-search.md), and [Mexico and Brazil product details](03-product-detail-mx-br.md). Browse the [complete API guide index](../README.md) or visit the [Bodapi product page](https://bodapi.com/apis/tiktok-app-data).
