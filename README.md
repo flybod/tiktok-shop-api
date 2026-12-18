@@ -1,4 +1,4 @@
-# TikTok Shop App Data API
+# TikTok Shop API – Product Data, Search, Reviews & Shop Information
 
 [中文](#中文) | [English](#english)
 
@@ -11,6 +11,11 @@
 ---
 
 ## 中文
+
+Bodapi 提供面向开发者的 **TikTok Shop API**，用于查询 TikTok Shop App 商品数据、搜索商品、获取商品评论及店铺信息。本文档覆盖 TikTok Shop product API、product search API、product details API、product reviews API 和 shop data API 的接口入口与 REST 调用方式。
+
+**快速入口：** [API 文档](https://bodapi.com/apis/tiktok-app-data) · [套餐与价格](https://bodapi.com/apis/tiktok-app-data/plans) · [联系定制](https://bodapi.com/contact)
+
 
 ### 用 API 获取 TikTok Shop 商品详情
 
@@ -154,6 +159,11 @@ curl -X POST "https://<API_BASE_URL>/api/tiktok-app-data/v1/tiktok-app-product-i
 
 ## English
 
+Bodapi provides a developer-focused **TikTok Shop API** for retrieving TikTok Shop App product data, searching products by keyword, accessing product comments, and looking up shop information. This guide covers the available product details API, product search API, product reviews API, and shop data endpoints, with REST request examples to help developers integrate TikTok Shop data into their applications.
+
+**Quick links:** [API documentation](https://bodapi.com/apis/tiktok-app-data) · [Plans and pricing](https://bodapi.com/apis/tiktok-app-data/plans) · [Custom integrations](https://bodapi.com/contact)
+
+
 ### Retrieve TikTok Shop product details with an API
 
 Product details are a common foundation for product discovery, competitor analysis, catalog tools, and e-commerce data workflows. Bodapi TikTok App Data API provides REST endpoints for TikTok Shop App data. Retrieve product details by product ID, then combine them with product search, comments, or shop data as needed.
@@ -295,3 +305,27 @@ You can also reach us on WeChat: **WeChat ID: `blackeyes0909`**.
 ---
 
 *This repository is an informational integration guide for Bodapi's TikTok App Data API. TikTok is a trademark of its respective owner; this project is not affiliated with or endorsed by TikTok.*
+
+
+## FAQ
+
+### Does this repository provide an official TikTok API?
+No. This repository documents Bodapi's TikTok App Data API. It is not an official TikTok SDK, and it is not affiliated with or endorsed by TikTok.
+
+### What data can I retrieve with the TikTok Shop API?
+The documented endpoints cover product details, keyword product search, product comments, shop product lists, and shop information. Available response fields depend on each endpoint's live response schema.
+
+### Can I search TikTok Shop products by keyword?
+Yes. Use the product search endpoint and provide the required `region` and `keyword` parameters. See the [product search documentation](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-search).
+
+### How do I retrieve TikTok Shop product details?
+Use the product detail endpoint with a target region and product ID. See the [Southeast Asia product detail API](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-info) or the [Mexico and Brazil endpoint](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-info-v1).
+
+### Which markets are documented?
+The Southeast Asia product detail and search documentation lists SG, TH, ID, MY, VN, and PH. A separate product detail endpoint is documented for Mexico (MX) and Brazil (BR). Check each endpoint's current schema for its exact region support.
+
+### How do I authenticate API requests?
+The examples use the `X-Bodapi-Key` request header. Create and manage your API key in the Bodapi console. Never publish a real API key in source code or commit it to Git.
+
+### Where can I see pricing or request a custom integration?
+Visit the [Bodapi TikTok App Data API plans](https://bodapi.com/apis/tiktok-app-data/plans) for current plan details, or [contact Bodapi](https://bodapi.com/contact) to discuss custom data requirements.
