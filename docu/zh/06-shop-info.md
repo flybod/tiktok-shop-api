@@ -35,3 +35,10 @@ curl -X POST "https://gateway.bodapi.com/api/tiktok-app-data/v1/tiktok-app-shop-
 ## 开始接入
 
 查看[店铺信息接口文档](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-shop-info)，并在 Playground 测试目标店铺。需要将店铺详情接入现有系统或定制查询流程？请[联系 Bodapi](https://bodapi.com/contact)。
+
+
+## 相关 TikTok Shop API 文档
+
+相关接口：店铺商品列表](05-shop-product-list.md) · [商品详情（东南亚）](01-product-detail-sea.md) · [商品搜索](04-product-search.md)
+
+查看完整的 [API 文档索引](../README.md)，或访问 [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) 查看接口、试用和套餐信息。
