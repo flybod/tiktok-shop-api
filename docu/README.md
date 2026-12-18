@@ -1,27 +1,35 @@
-# TikTok App Data API articles / 接口推广文章
+# TikTok Shop API Documentation & Integration Guides
 
-按语言分别阅读 6 个接口的推广文章。每篇文章包含使用场景、请求参数、调用示例和响应字段说明。响应业务字段以官方接口 Playground 的实际返回为准。
+Developer guides and REST API references for Bodapi's TikTok Shop App Data API. Explore how to retrieve product details, search TikTok Shop products by keyword, collect product comments, and query shop product lists and shop information.
 
-## 中文文章
+Use the language-specific guides below. Each article describes one endpoint, its documented parameters, a request example, and notes about the response. Always check the live Bodapi endpoint page for the latest schema and response fields.
 
-- [东南亚商品详情](zh/01-product-detail-sea.md)
-- [商品评论（时间排序）](zh/02-product-comments.md)
-- [墨西哥与巴西商品详情 v1](zh/03-product-detail-mx-br.md)
-- [商品搜索（Mall 筛选）](zh/04-product-search.md)
-- [店铺商品列表](zh/05-shop-product-list.md)
-- [店铺信息](zh/06-shop-info.md)
+## English TikTok Shop API guides
 
-## English articles
+| Guide | What it covers |
+|---|---|
+| [TikTok Shop Product Detail API – Southeast Asia](en/01-product-detail-sea.md) | Retrieve product details by product ID across documented Southeast Asian markets |
+| [TikTok Shop Product Comments API](en/02-product-comments.md) | Retrieve time-sorted product comments with cursor pagination |
+| [TikTok Shop Product Detail API – Mexico and Brazil](en/03-product-detail-mx-br.md) | Product detail lookup for MX and BR |
+| [TikTok Shop Product Search API](en/04-product-search.md) | Search products by keyword with default Mall shop filtering |
+| [TikTok Shop Shop Product List API](en/05-shop-product-list.md) | Retrieve a shop's product list |
+| [TikTok Shop Shop Information API](en/06-shop-info.md) | Query shop and seller information |
 
-- [Product detail (Southeast Asia)](en/01-product-detail-sea.md)
-- [Product comments (time-sorted)](en/02-product-comments.md)
-- [Product detail v1 (Mexico and Brazil)](en/03-product-detail-mx-br.md)
-- [Product search (Mall-filtered)](en/04-product-search.md)
-- [Shop product list](en/05-shop-product-list.md)
-- [Shop information](en/06-shop-info.md)
+## 中文 TikTok Shop API 文档
 
-## Product links
+| 文档 | 内容 |
+|---|---|
+| [TikTok Shop 东南亚商品详情 API](zh/01-product-detail-sea.md) | 根据商品 ID 查询文档列出的东南亚市场商品详情 |
+| [TikTok Shop 商品评论 API](zh/02-product-comments.md) | 获取按时间排序的商品评论并使用 cursor 分页 |
+| [TikTok Shop 墨西哥与巴西商品详情 API](zh/03-product-detail-mx-br.md) | 查询 MX 和 BR 市场商品详情 |
+| [TikTok Shop 商品搜索 API](zh/04-product-search.md) | 按关键词搜索商品，默认 Mall 店铺筛选 |
+| [TikTok Shop 店铺商品列表 API](zh/05-shop-product-list.md) | 获取指定店铺的商品列表 |
+| [TikTok Shop 店铺信息 API](zh/06-shop-info.md) | 查询店铺和卖家信息 |
 
-- [TikTok App Data API](https://bodapi.com/apis/tiktok-app-data)
-- [Plans](https://bodapi.com/apis/tiktok-app-data/plans)
-- [Contact Bodapi](https://bodapi.com/contact)
+## Bodapi API resources
+
+- [TikTok App Data API – endpoint overview](https://bodapi.com/apis/tiktok-app-data)
+- [Plans and pricing](https://bodapi.com/apis/tiktok-app-data/plans)
+- [Contact Bodapi for custom API requirements](https://bodapi.com/contact)
+
+*This repository documents Bodapi's API service. It is not an official TikTok SDK and is not affiliated with or endorsed by TikTok.*
