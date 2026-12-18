@@ -35,3 +35,8 @@ The official description confirms that the endpoint returns shop metadata and de
 ## Get started
 
 Review the [shop information documentation](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-shop-info) and test a target shop in the Playground. For integration with an existing system or a tailored lookup workflow, [contact Bodapi](https://bodapi.com/contact).
+
+
+## Related TikTok Shop API endpoints
+
+Continue with [shop product lists](05-shop-product-list.md), [product details](01-product-detail-sea.md), and [product search](04-product-search.md). Browse the [complete API guide index](../README.md) or visit the [Bodapi product page](https://bodapi.com/apis/tiktok-app-data).
