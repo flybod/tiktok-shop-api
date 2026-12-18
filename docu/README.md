@@ -33,3 +33,15 @@ Use the language-specific guides below. Each article describes one endpoint, its
 - [Contact Bodapi for custom API requirements](https://bodapi.com/contact)
 
 *This repository documents Bodapi's API service. It is not an official TikTok SDK and is not affiliated with or endorsed by TikTok.*
+
+## Practical integration tutorials
+
+- [How to Build a TikTok Shop Product Research Workflow with an API](../guides/tiktok-shop-product-research.md) — connect keyword discovery with product detail lookups.
+- [How to Monitor TikTok Shop Products with a Product Data API](../guides/tiktok-shop-product-monitoring.md) — design a repeatable product monitoring pipeline.
+- [How to Collect TikTok Shop Product Comments with an API](../guides/tiktok-shop-comments-workflow.md) — use the comments endpoint and cursor pagination.
+
+## Developer code examples
+
+- [Python product search example](../examples/python/product_search.py)
+- [Node.js product search example](../examples/nodejs/product-search.mjs)
+- [Example setup and credentials](../examples/README.md)
