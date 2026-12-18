@@ -32,3 +32,10 @@ The endpoint is documented for product details. The public response example show
 ## Get started
 
 Review the [TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) and its [plans](https://bodapi.com/apis/tiktok-app-data/plans). For additional markets, fields, or a custom integration, contact Bodapi through its [contact page](https://bodapi.com/contact).
+
+
+## Related TikTok Shop API endpoints
+
+Related guides: Product search](04-product-search.md) · [Product comments](02-product-comments.md) · [Shop product list](05-shop-product-list.md) · [Shop information](06-shop-info.md)
+
+Browse the full [API documentation index](../README.md) or visit [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) for endpoint details, testing, and plan information.
