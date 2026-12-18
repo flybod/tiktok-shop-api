@@ -31,3 +31,10 @@ curl -X POST "https://gateway.bodapi.com/api/tiktok-app-data/v1/tiktok-app-produ
 ## 开始接入
 
 查看[商品评论接口说明](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-comment)并在 Playground 测试分页。想把评论数据接入现有分析工具或定制采集流程？请[联系 Bodapi](https://bodapi.com/contact)。
+
+
+## 相关 TikTok Shop API 文档
+
+相关接口：商品详情（东南亚）](01-product-detail-sea.md) · [商品搜索](04-product-search.md) · [商品详情（墨西哥与巴西）](03-product-detail-mx-br.md)
+
+查看完整的 [API 文档索引](../README.md)，或访问 [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) 查看接口、试用和套餐信息。
