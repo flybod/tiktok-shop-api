@@ -32,3 +32,10 @@ curl -X POST "https://gateway.bodapi.com/api/tiktok-app-data/v1/tiktok-app-produ
 ## 开始接入
 
 打开 [TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) 查看产品与接口详情，或在[套餐页面](https://bodapi.com/apis/tiktok-app-data/plans)了解调用额度。若要增加市场、扩展字段或定制集成，可通过[联系页面](https://bodapi.com/contact)沟通。
+
+
+## 相关 TikTok Shop API 文档
+
+相关接口：商品搜索（Mall 筛选）](04-product-search.md) · [商品详情（东南亚）](01-product-detail-sea.md) · [店铺商品列表](05-shop-product-list.md) · [店铺信息](06-shop-info.md) · [商品评论](02-product-comments.md)
+
+查看完整的 [API 文档索引](../README.md)，或访问 [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) 查看接口、试用和套餐信息。
