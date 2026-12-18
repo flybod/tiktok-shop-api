@@ -33,3 +33,10 @@ curl -X POST "https://gateway.bodapi.com/api/tiktok-app-data/v1/tiktok-app-produ
 搜索适合发现候选商品，商品详情接口适合围绕商品 ID 查询详情。将两者串联，可建立从关键词发现到商品数据采集的应用流程。
 
 开始测试请访问[商品搜索文档](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-search)。需要自定义搜索需求或新增市场，请[联系 Bodapi](https://bodapi.com/contact)。
+
+
+## 相关 TikTok Shop API 文档
+
+相关接口：商品详情（东南亚）](01-product-detail-sea.md) · [商品评论](02-product-comments.md) · [店铺商品列表](05-shop-product-list.md)
+
+查看完整的 [API 文档索引](../README.md)，或访问 [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) 查看接口、试用和套餐信息。
