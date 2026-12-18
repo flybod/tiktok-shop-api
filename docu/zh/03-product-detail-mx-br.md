@@ -30,3 +30,10 @@ curl -X POST "https://gateway.bodapi.com/api/tiktok-app-data/v1/tiktok-app-produ
 ## 开始接入
 
 访问[墨西哥与巴西商品详情接口页](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-info-v1)了解参数和试用 Playground。需要新增拉美市场或定制数据流程？请通过[联系页面](https://bodapi.com/contact)与 Bodapi 沟通。
+
+
+## 相关 TikTok Shop API 文档
+
+相关接口：商品详情（东南亚）](01-product-detail-sea.md) · [商品搜索](04-product-search.md)
+
+查看完整的 [API 文档索引](../README.md)，或访问 [Bodapi TikTok App Data API](https://bodapi.com/apis/tiktok-app-data) 查看接口、试用和套餐信息。
