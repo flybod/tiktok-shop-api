@@ -40,6 +40,10 @@ TikTok Shop 商品详情是许多选品、竞品分析、商品监控和电商�
 | [店铺商品列表](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-shop-list) | `/api/tiktok-app-data/v1/tiktok-app-shop-list` | 获取店铺商品列表，接受灵活的 JSON 参数 |
 | [店铺信息](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-shop-info) | `/api/tiktok-app-data/v1/tiktok-app-shop-info` | 查询店铺元数据和详情 |
 
+### 接口推广文章
+
+按语言查看每个接口的推广文章、使用示例与字段说明：[中文文章索引](docu/README.md#中文文章) · [English article index](docu/README.md#english-articles)。
+
 ### 重点接口：商品详情（东南亚）
 
 **用途：** 根据 TikTok Shop 商品 ID 获取商品详情。适合需要围绕已知商品建立查询、分析或监控流程的应用。
@@ -177,6 +181,10 @@ All endpoints use `POST`. The paths below are shown in Bodapi's documentation. U
 | [Product search (Mall-filtered)](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-product-search) | `/api/tiktok-app-data/v1/tiktok-app-product-search` | Search products by keyword with default Mall shop filtering |
 | [Shop product list](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-shop-list) | `/api/tiktok-app-data/v1/tiktok-app-shop-list` | Retrieve a shop's product list using flexible JSON parameters |
 | [Shop information](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-shop-info) | `/api/tiktok-app-data/v1/tiktok-app-shop-info` | Retrieve shop metadata and details |
+
+### API articles
+
+Browse one article per endpoint, with usage examples and field notes: [English article index](docu/README.md#english-articles).
 
 ### Featured endpoint: product detail (Southeast Asia)
 
