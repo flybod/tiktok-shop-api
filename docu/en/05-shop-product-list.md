@@ -36,3 +36,8 @@ The endpoint is documented to retrieve a shop's product list, but the public pag
 ## Get started
 
 Review the [shop product list documentation](https://bodapi.com/apis/tiktok-app-data/v1/tiktok-app-shop-list) for the current request schema. For a tailored shop catalog workflow or additional fields, [contact Bodapi](https://bodapi.com/contact).
+
+
+## Related TikTok Shop API endpoints
+
+Continue with [shop information](06-shop-info.md), [product details](01-product-detail-sea.md), and [product search](04-product-search.md). Browse the [complete API guide index](../README.md) or visit the [Bodapi product page](https://bodapi.com/apis/tiktok-app-data).
