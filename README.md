@@ -329,3 +329,17 @@ The examples use the `X-Bodapi-Key` request header. Create and manage your API k
 
 ### Where can I see pricing or request a custom integration?
 Visit the [Bodapi TikTok App Data API plans](https://bodapi.com/apis/tiktok-app-data/plans) for current plan details, or [contact Bodapi](https://bodapi.com/contact) to discuss custom data requirements.
+
+
+## Developer tutorials and code examples
+
+Build practical workflows with the API guides and starter examples in this repository:
+
+- [Build a TikTok Shop product research workflow](guides/tiktok-shop-product-research.md)
+- [Monitor TikTok Shop products with an API](guides/tiktok-shop-product-monitoring.md)
+- [Collect TikTok Shop product comments](guides/tiktok-shop-comments-workflow.md)
+- [Python product search example](examples/python/product_search.py)
+- [Node.js product search example](examples/nodejs/product-search.mjs)
+- [All endpoint guides](docu/README.md)
+
+These tutorials use documented endpoints and request parameters. Confirm response fields and pagination behavior in the live Bodapi Playground before implementing application-specific data models.
