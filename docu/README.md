@@ -30,11 +30,13 @@ Use the language-specific guides below. Each article describes one endpoint, its
 
 - [外贸团队如何监控 TikTok Shop 店铺商品目录](zh/2026-12-19-shop-assortment-monitoring.md)
 - [用店铺信息 API 把供应商名单接入数据系统](zh/2026-12-20-vendor-roster-shop-profile-api.md)
+- [用简单方式认识 TikTok Shop 商品评论 API](zh/2026-12-21-product-comments-plain-guide.md)
 
 ## English API application articles
 
 - [Monitor TikTok Shop assortments at the shop level](en/2026-12-19-shop-assortment-monitoring.md)
 - [Connect a vendor roster to TikTok Shop information](en/2026-12-20-vendor-roster-shop-profile-api.md)
+- [A plain-language guide to the TikTok Shop product comments API](en/2026-12-21-product-comments-plain-guide.md)
 
 ## Bodapi API resources
 
