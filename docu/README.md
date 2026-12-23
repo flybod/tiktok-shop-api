@@ -32,6 +32,7 @@ Use the language-specific guides below. Each article describes one endpoint, its
 - [用店铺信息 API 把供应商名单接入数据系统](zh/2026-12-20-vendor-roster-shop-profile-api.md)
 - [用简单方式认识 TikTok Shop 商品评论 API](zh/2026-12-21-product-comments-plain-guide.md)
 - [拓展新品类时，用关键词搜索建立候选商品清单](zh/2026-12-22-category-expansion-product-search.md)
+- [东南亚商品详情接口：把市场代码纳入请求路由](zh/2026-12-23-sea-product-detail-region-routing.md)
 
 ## English API application articles
 
@@ -39,6 +40,7 @@ Use the language-specific guides below. Each article describes one endpoint, its
 - [Connect a vendor roster to TikTok Shop information](en/2026-12-20-vendor-roster-shop-profile-api.md)
 - [A plain-language guide to the TikTok Shop product comments API](en/2026-12-21-product-comments-plain-guide.md)
 - [Use keyword search to screen products for a new category](en/2026-12-22-category-expansion-product-search.md)
+- [Route Southeast Asia product detail requests by market](en/2026-12-23-sea-product-detail-region-routing.md)
 
 ## Bodapi API resources
 
