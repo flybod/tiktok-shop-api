@@ -34,6 +34,7 @@ Use the language-specific guides below. Each article describes one endpoint, its
 - [拓展新品类时，用关键词搜索建立候选商品清单](zh/2026-12-22-category-expansion-product-search.md)
 - [东南亚商品详情接口：把市场代码纳入请求路由](zh/2026-12-23-sea-product-detail-region-routing.md)
 - [已知商品编号后，怎么查询墨西哥和巴西商品详情？](zh/2026-12-24-mx-br-product-detail-explained.md)
+- [外贸选品时，如何把商品评论纳入反馈复核](zh/2026-12-25-product-feedback-review-workflow.md)
 
 ## English API application articles
 
@@ -43,6 +44,7 @@ Use the language-specific guides below. Each article describes one endpoint, its
 - [Use keyword search to screen products for a new category](en/2026-12-22-category-expansion-product-search.md)
 - [Route Southeast Asia product detail requests by market](en/2026-12-23-sea-product-detail-region-routing.md)
 - [How to look up a known TikTok Shop product in Mexico or Brazil](en/2026-12-24-mx-br-product-detail-explained.md)
+- [Include product comments in a feedback review workflow](en/2026-12-25-product-feedback-review-workflow.md)
 
 ## Bodapi API resources
 
