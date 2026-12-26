@@ -35,6 +35,7 @@ Use the language-specific guides below. Each article describes one endpoint, its
 - [东南亚商品详情接口：把市场代码纳入请求路由](zh/2026-12-23-sea-product-detail-region-routing.md)
 - [已知商品编号后，怎么查询墨西哥和巴西商品详情？](zh/2026-12-24-mx-br-product-detail-explained.md)
 - [外贸选品时，如何把商品评论纳入反馈复核](zh/2026-12-25-product-feedback-review-workflow.md)
+- [技术接入店铺商品列表：先确认游标，再推进同步](zh/2026-12-26-shop-list-cursor-integration.md)
 
 ## English API application articles
 
@@ -45,6 +46,7 @@ Use the language-specific guides below. Each article describes one endpoint, its
 - [Route Southeast Asia product detail requests by market](en/2026-12-23-sea-product-detail-region-routing.md)
 - [How to look up a known TikTok Shop product in Mexico or Brazil](en/2026-12-24-mx-br-product-detail-explained.md)
 - [Include product comments in a feedback review workflow](en/2026-12-25-product-feedback-review-workflow.md)
+- [Integrate shop product lists by validating cursor behavior](en/2026-12-26-shop-list-cursor-integration.md)
 
 ## Bodapi API resources
 
